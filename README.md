@@ -23,6 +23,3 @@ A background application that runs on a continuous loop. It reads the CSV file g
 ## 💻 Tech Stack
 * **Language:** Python 3
 * **External Libraries:** `requests`, `beautifulsoup4`, `plyer`
-
----
-*Built as a stepping stone into the world of software development!*
